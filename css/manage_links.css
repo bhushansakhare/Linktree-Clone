@@ -1,0 +1,95 @@
+/* ===== ACTION BUTTONS ===== */
+.data-table button {
+    padding: 8px 14px;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    margin: 2px;
+    font-size: 14px;
+}
+
+/* Enable / Disable Button */
+.data-table button:first-child {
+    background: linear-gradient(135deg, #2563eb, #1d4ed8);
+    color: #fff;
+    box-shadow: 0 4px 10px rgba(37,99,235,0.3);
+}
+
+.data-table button:first-child:hover {
+    transform: translateY(-2px);
+    background: linear-gradient(135deg, #1d4ed8, #1e40af);
+}
+
+/* Delete Button */
+.data-table button:last-child {
+    background: linear-gradient(135deg, #ef4444, #dc2626);
+    color: #fff;
+    box-shadow: 0 4px 10px rgba(239,68,68,0.3);
+}
+
+.data-table button:last-child:hover {
+    transform: translateY(-2px);
+    background: linear-gradient(135deg, #dc2626, #b91c1c);
+}
+
+/* ===== STATUS BADGES ===== */
+.data-table td:nth-child(6) {
+    font-weight: 700;
+}
+
+.data-table td:nth-child(6):contains("Active") {
+    color: #16a34a;
+}
+
+.data-table td:nth-child(6):contains("Hidden") {
+    color: #dc2626;
+}
+
+/* ===== VISIT LINK ===== */
+.data-table a {
+    padding: 6px 12px;
+    background: #10b981;
+    color: #fff;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background 0.2s ease;
+}
+
+.data-table a:hover {
+    background: #059669;
+}
+
+/* ===== TABLE ROW HOVER ===== */
+.data-table tbody tr {
+    transition: background 0.2s ease;
+}
+
+.data-table tbody tr:hover {
+    background: #f9fafb;
+}
+
+/* ===== PAGINATION IMPROVED ===== */
+.pagination a {
+    padding: 10px 14px;
+    margin: 0 4px;
+    background: #e5e7eb;
+    color: #111827;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.pagination a:hover {
+    background: #dbeafe;
+    color: #1d4ed8;
+}
+
+.pagination a.active {
+    background: linear-gradient(135deg, #2563eb, #1e40af);
+    color: #fff;
+    box-shadow: 0 4px 10px rgba(37,99,235,0.35);
+}
